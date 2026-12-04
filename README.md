@@ -1,2 +1,5 @@
 # linksy
-This web application acts as redirection GitHub pages repo for my LinkStack page where users can find fun, useful and open source applications, website. 
+
+Public links page for Sai Yellanki. GitHub Pages serves this site as static HTML: the profile, the link list, and the terms, privacy, and contact pages.
+
+Icons and fonts live in this repository. Security reports go through [private vulnerability reporting](SECURITY.md).
